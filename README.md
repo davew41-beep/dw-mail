@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="images/logo.png" alt="DW MAIL" width="150">
-</p>
-
 <h1 align="center">DW MAIL</h1>
 
 <p align="center">
